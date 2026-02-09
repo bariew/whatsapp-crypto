@@ -1,0 +1,36 @@
+{
+  "name": "bariew/whatsapp-crypto",
+  "description": "PSR-7 stream decorators for WhatsApp-style encryption and decryption",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Bariev Pavel",
+      "email": "bariew@yandex.ru"
+    }
+  ],
+  "require": {
+    "php": "^7.4|^8.0",
+    "psr/http-message": "^1.0|^2.0",
+    "guzzlehttp/psr7": "^2.0",
+    "ext-openssl": "*",
+    "ext-hash": "*"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.0|^10.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "bariew\\WhatsAppCrypto\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "bariew\\WhatsAppCrypto\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit"
+  }
+}
+
