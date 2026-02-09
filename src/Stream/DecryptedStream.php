@@ -59,7 +59,7 @@ class DecryptedStream extends AbstractStream
         $computedMacTruncated = substr($computedMac, 0, self::MAC_LENGTH);
 
         // Use timing-safe comparison
-        if ($computedMacTruncated !== $expectedMac) {
+        if (!hash_equals($computedMacTruncated, $expectedMac)) {
             throw new \RuntimeException('MAC verification failed');
         }
     }
